@@ -16,7 +16,25 @@ This repository serves as a curated collection of **Skills** and **Workflows** d
 
 ### Usage
 
-To use a skill from this repository, you can import it into your Antigravity environment using the `install-anti-skills` workflow itself, or manually clone the specific skill directory to your `.agent/skills` folder.
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/codeF1x/antigravity-skills.git
+   ```
+2. **Install the Skill**:
+   Copy the **entire skill folder** (e.g., `install-anti-skills`) into your Antigravity skills directory.
+   _(Create the directory if it doesn't exist)_
+   - **Project-specific**: `.agent/skills/`
+   - **Global**: `~/.gemini/antigravity/skills/`
+
+   **Verification**:
+   Ensure the final path looks like this:
+   - `.agent/skills/install-anti-skills/SKILL.md`
+
+   ### Example Prompt
+
+   Once installed, you can use the skill by asking Antigravity:
+
+   > "Use the install-anti-skills to install the 'writing-plans' skill from GitHub."
 
 ---
 
@@ -34,4 +52,22 @@ To use a skill from this repository, you can import it into your Antigravity env
 
 ### 使用方法
 
-要使用本仓库中的技能，你可以通过 `install-anti-skills` 工作流直接导入，或者手动将特定的技能文件夹克隆到你的 `.agent/skills` 目录中。
+1. **克隆仓库**:
+   ```bash
+   git clone https://github.com/codeF1x/antigravity-skills.git
+   ```
+2. **安装技能**:
+   将**整个技能文件夹**（例如 `install-anti-skills`）复制到你的 Antigravity 技能目录中。
+   _（如果目录不存在，请先创建它）_
+   - **项目专用**: `.agent/skills/`
+   - **全局通用**: `~/.gemini/antigravity/skills/`
+
+   **验证**:
+   确保最终的文件路径结构如下所示：
+   - `.agent/skills/install-anti-skills/SKILL.md`
+
+   ### 使用示例
+
+   安装完成后，你可以通过向 Antigravity 发送指令来使用该技能：
+
+   > "使用 install-anti-skills 从 GitHub 安装 'writing-plans' 技能。"

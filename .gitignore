@@ -1,0 +1,28 @@
+# System
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+
+# Environment variables
+.env
+.env.local
+
+# Editor directories and files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS generated files
+ehthumbs.db
+Desktop.ini
+
+# Temp
+tmp/
+temp/
+.agent/
